@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="Polly.Joanna-Neural">Thanks for calling Woof Gang Bakery and Grooming in Plano. Please hold while we connect you.</Say>
+  <Dial timeout="45"><Sip>sip:woofgangplano@sip.telnyx.com</Sip></Dial>
+  <Say voice="Polly.Joanna-Neural">Sorry we missed your call at Woof Gang Plano. Please leave your name, number, and your pet's name after the tone, and we'll call you back.</Say>
+  <Record maxLength="120" playBeep="true" finishOnKey="#" timeout="10"/>
+  <Say voice="Polly.Joanna-Neural">Thank you. Goodbye.</Say>
+  <Hangup/>
+</Response>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="Polly.Joanna-Neural">Thanks for calling Pro-Cuts Hair Salon in Sherman. Please hold while we connect you.</Say>
+  <Dial timeout="45"><Sip>sip:procuts@sip.telnyx.com</Sip></Dial>
+  <Say voice="Polly.Joanna-Neural">Sorry we missed your call at Pro-Cuts Sherman. Please leave your name and number after the tone, and we'll call you back.</Say>
+  <Record maxLength="120" playBeep="true" finishOnKey="#" timeout="10"/>
+  <Say voice="Polly.Joanna-Neural">Thank you. Goodbye.</Say>
+  <Hangup/>
+</Response>

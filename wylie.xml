@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="Polly.Joanna-Neural">Thanks for calling SmartStyle Hair Salon in Wylie. Please hold while we connect you.</Say>
+  <Dial timeout="45"><Sip>sip:smartstyle@sip.telnyx.com</Sip></Dial>
+  <Say voice="Polly.Joanna-Neural">Sorry we missed your call at SmartStyle Wylie. Please leave your name and number after the tone, and we'll call you back.</Say>
+  <Record maxLength="120" playBeep="true" finishOnKey="#" timeout="10"/>
+  <Say voice="Polly.Joanna-Neural">Thank you. Goodbye.</Say>
+  <Hangup/>
+</Response>
